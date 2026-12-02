@@ -1,3 +1,4 @@
 run_start_utc,run_end_utc,collector,n_requests,n_ok,n_nodata,n_error,n_events
 2026-12-01T05:10:23Z,2026-12-01T05:12:14Z,gha,72,36,36,0,26
 2026-12-01T23:54:27Z,2026-12-01T23:55:02Z,gha,72,34,38,0,34
+2026-12-02T20:35:22Z,2026-12-02T20:38:34Z,gha,72,59,11,2,38
