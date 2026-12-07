@@ -1,3 +1,5 @@
 poll_utc,zone,var,delivery_date,http_status,error
 2026-12-02T20:35:22Z,DE_LU,ws_id,2026-12-02,599,
 2026-12-02T20:35:27Z,DE_LU,ws_cur,2026-12-02,599,
+2026-12-07T16:22:01Z,DE_LU,ws_cur,2026-12-08,599,
+2026-12-07T16:22:02Z,FR,load_da,2026-12-08,599,
