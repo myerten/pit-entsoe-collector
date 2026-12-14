@@ -7,3 +7,5 @@ poll_utc,zone,var,delivery_date,http_status,error
 2026-12-09T15:32:07Z,DE_LU,gen_da,2026-12-10,599,
 2026-12-09T15:32:07Z,DE_LU,ws_da,2026-12-10,599,
 2026-12-09T15:32:07Z,DE_LU,ws_id,2026-12-09,599,
+2026-12-14T14:10:02Z,DK1,price_da,2026-12-14,599,
+2026-12-14T14:10:13Z,ES,gen_da,2026-12-15,599,
