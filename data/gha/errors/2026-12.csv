@@ -15,3 +15,4 @@ poll_utc,zone,var,delivery_date,http_status,error
 2026-12-16T16:01:03Z,FR,ws_cur,2026-12-17,599,
 2026-12-16T16:02:30Z,DK1,price_da,2026-12-17,599,
 2026-12-16T16:02:34Z,ES,load_da,2026-12-17,599,
+2026-12-16T23:05:27Z,BE,gen_da,2026-12-18,599,
