@@ -1364,3 +1364,14 @@ poll_utc,prev_poll_utc,collector,zone,var,delivery_date,event,n_points,sha256,sn
 2026-12-21T22:44:51Z,2026-12-21T15:28:43Z,gha,ES,ws_cur,2026-12-22,revised,167,80828bbbe74bb932,data/gha/snapshots/ws_cur/ES/2026-12-22/20261221T224451Z.csv.gz,200
 2026-12-21T22:44:51Z,2026-12-21T06:07:33Z,gha,ES,price_da,2026-12-21,revised,317,3e301241c7a039ad,data/gha/snapshots/price_da/ES/2026-12-21/20261221T224451Z.csv.gz,200
 2026-12-21T22:44:51Z,2026-12-21T15:28:48Z,gha,ES,price_da,2026-12-22,revised,269,81e699bc6ee6cdd5,data/gha/snapshots/price_da/ES/2026-12-22/20261221T224451Z.csv.gz,200
+2026-12-22T03:33:53Z,2026-12-21T22:42:32Z,gha,DE_LU,ws_cur,2026-12-22,revised,96,fbafa4916259fe08,data/gha/snapshots/ws_cur/DE_LU/2026-12-22/20261222T033353Z.csv.gz,200
+2026-12-22T03:34:59Z,2026-12-21T22:43:35Z,gha,BE,load_da,2026-12-22,revised,96,1adb66f610c217d9,data/gha/snapshots/load_da/BE/2026-12-22/20261222T033459Z.csv.gz,200
+2026-12-22T03:34:59Z,,gha,BE,load_da,2026-12-23,first_seen,96,fd7f0294da0bcd5f,data/gha/snapshots/load_da/BE/2026-12-23/20261222T033459Z.csv.gz,200
+2026-12-22T03:35:19Z,2026-12-21T22:43:52Z,gha,BE,ws_cur,2026-12-22,revised,83,4cc4a3dc6a679b67,data/gha/snapshots/ws_cur/BE/2026-12-22/20261222T033519Z.csv.gz,200
+2026-12-22T03:35:20Z,,gha,BE,ws_cur,2026-12-23,first_seen,35,60ffe91971b3601d,data/gha/snapshots/ws_cur/BE/2026-12-23/20261222T033520Z.csv.gz,200
+2026-12-22T03:35:31Z,2026-12-21T22:44:05Z,gha,DK1,load_da,2026-12-22,revised,24,9f28b5e522a81fe9,data/gha/snapshots/load_da/DK1/2026-12-22/20261222T033531Z.csv.gz,200
+2026-12-22T03:35:47Z,2026-12-21T22:44:14Z,gha,DK1,ws_id,2026-12-22,revised,249,378a0c16601232b0,data/gha/snapshots/ws_id/DK1/2026-12-22/20261222T033547Z.csv.gz,200
+2026-12-22T03:35:54Z,2026-12-21T22:44:21Z,gha,DK1,ws_cur,2026-12-22,revised,249,a1c52b83009e6de5,data/gha/snapshots/ws_cur/DK1/2026-12-22/20261222T033554Z.csv.gz,200
+2026-12-22T03:36:01Z,2026-12-21T22:44:24Z,gha,DK1,price_da,2026-12-22,revised,192,24c335e8feb219e9,data/gha/snapshots/price_da/DK1/2026-12-22/20261222T033601Z.csv.gz,200
+2026-12-22T03:36:07Z,,gha,ES,load_da,2026-12-23,first_seen,95,12b094b7549787a5,data/gha/snapshots/load_da/ES/2026-12-23/20261222T033607Z.csv.gz,200
+2026-12-22T03:36:31Z,,gha,ES,ws_cur,2026-12-23,first_seen,179,595763719a504efd,data/gha/snapshots/ws_cur/ES/2026-12-23/20261222T033631Z.csv.gz,200
