@@ -161,3 +161,4 @@ poll_utc,zone,var,delivery_date,http_status,error
 2026-12-25T01:55:05Z,NL,price_da,2026-12-26,599,
 2026-12-25T01:55:07Z,BE,load_da,2026-12-25,599,
 2026-12-25T01:56:14Z,DK1,ws_id,2026-12-25,599,
+2026-12-25T08:44:03Z,DK1,ws_da,2026-12-25,599,
