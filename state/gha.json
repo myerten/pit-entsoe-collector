@@ -21,7 +21,7 @@
 },
 "BE|gen_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:18:07Z"
+"last_poll": "2026-12-30T11:08:22Z"
 },
 "BE|load_da|2026-12-26": {
 "hash": "e9b090a9046bebe8",
@@ -41,11 +41,11 @@
 },
 "BE|load_da|2026-12-30": {
 "hash": "0c5b6a8768efc02b",
-"last_poll": "2026-12-30T03:18:04Z"
+"last_poll": "2026-12-30T11:08:17Z"
 },
 "BE|load_da|2026-12-31": {
-"hash": "28f64356313a0e68",
-"last_poll": "2026-12-30T03:18:05Z"
+"hash": "e61de6f8c26da482",
+"last_poll": "2026-12-30T11:08:20Z"
 },
 "BE|price_da|2026-12-26": {
 "hash": "9a4ba4f186d5cf19",
@@ -65,11 +65,11 @@
 },
 "BE|price_da|2026-12-30": {
 "hash": "3410d15ce50e976c",
-"last_poll": "2026-12-30T03:18:20Z"
+"last_poll": "2026-12-30T11:08:40Z"
 },
 "BE|price_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:18:22Z"
+"last_poll": "2026-12-30T11:08:42Z"
 },
 "BE|ws_cur|2026-12-26": {
 "hash": "cfcb96910e3c2cd0",
@@ -92,8 +92,8 @@
 "last_poll": "2026-12-30T03:18:20Z"
 },
 "BE|ws_cur|2026-12-31": {
-"hash": "7f7845342bcac786",
-"last_poll": "2026-12-30T03:18:20Z"
+"hash": "8ba213ccf41770ce",
+"last_poll": "2026-12-30T11:08:39Z"
 },
 "BE|ws_da|2026-12-26": {
 "hash": "894d9bae85cc656d",
@@ -113,11 +113,11 @@
 },
 "BE|ws_da|2026-12-30": {
 "hash": "d1a0d2e43b2512a0",
-"last_poll": "2026-12-30T03:18:12Z"
+"last_poll": "2026-12-30T11:08:23Z"
 },
 "BE|ws_da|2026-12-31": {
-"hash": null,
-"last_poll": "2026-12-30T03:18:18Z"
+"hash": "685c1b0836e6dd55",
+"last_poll": "2026-12-30T11:08:24Z"
 },
 "BE|ws_id|2026-12-26": {
 "hash": "5c4641e688434f0b",
@@ -136,12 +136,12 @@
 "last_poll": "2026-12-29T22:52:38Z"
 },
 "BE|ws_id|2026-12-30": {
-"hash": null,
-"last_poll": "2026-12-30T03:18:19Z"
+"hash": "e6aee6adcf791a1a",
+"last_poll": "2026-12-30T11:08:25Z"
 },
 "BE|ws_id|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:18:20Z"
+"last_poll": "2026-12-30T11:08:26Z"
 },
 "DE_LU|gen_da|2026-12-26": {
 "hash": "e365d571864ac4d2",
@@ -161,11 +161,11 @@
 },
 "DE_LU|gen_da|2026-12-30": {
 "hash": "acbb4505a7121af6",
-"last_poll": "2026-12-30T03:17:00Z"
+"last_poll": "2026-12-30T11:06:57Z"
 },
 "DE_LU|gen_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:17:00Z"
+"last_poll": "2026-12-30T11:06:57Z"
 },
 "DE_LU|load_da|2026-12-26": {
 "hash": "3fb766a71582f7ca",
@@ -185,11 +185,11 @@
 },
 "DE_LU|load_da|2026-12-30": {
 "hash": "2bb2f76bada3176c",
-"last_poll": "2026-12-30T03:17:00Z"
+"last_poll": "2026-12-30T11:06:57Z"
 },
 "DE_LU|load_da|2026-12-31": {
-"hash": null,
-"last_poll": "2026-12-30T03:17:00Z"
+"hash": "6c9c337ddd673eca",
+"last_poll": "2026-12-30T11:06:57Z"
 },
 "DE_LU|price_da|2026-12-26": {
 "hash": "6876d71d555afdb7",
@@ -209,11 +209,11 @@
 },
 "DE_LU|price_da|2026-12-30": {
 "hash": "94480f6163b1c783",
-"last_poll": "2026-12-30T03:17:15Z"
+"last_poll": "2026-12-30T11:07:16Z"
 },
 "DE_LU|price_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:17:16Z"
+"last_poll": "2026-12-30T11:07:19Z"
 },
 "DE_LU|ws_cur|2026-12-26": {
 "hash": "7a2fed395eb57b51",
@@ -232,8 +232,8 @@
 "last_poll": "2026-12-29T22:51:35Z"
 },
 "DE_LU|ws_cur|2026-12-30": {
-"hash": "4977b8bc5924604f",
-"last_poll": "2026-12-30T03:17:15Z"
+"hash": "dd5bf0064fa679d6",
+"last_poll": "2026-12-30T11:07:16Z"
 },
 "DE_LU|ws_cur|2026-12-31": {
 "hash": null,
@@ -257,11 +257,11 @@
 },
 "DE_LU|ws_da|2026-12-30": {
 "hash": "c7fa2c315b064bdb",
-"last_poll": "2026-12-30T03:17:00Z"
+"last_poll": "2026-12-30T11:06:57Z"
 },
 "DE_LU|ws_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:17:00Z"
+"last_poll": "2026-12-30T11:06:57Z"
 },
 "DE_LU|ws_id|2026-12-26": {
 "hash": "08af40cf01f9c787",
@@ -280,12 +280,12 @@
 "last_poll": "2026-12-29T22:51:17Z"
 },
 "DE_LU|ws_id|2026-12-30": {
-"hash": null,
-"last_poll": "2026-12-30T03:17:00Z"
+"hash": "c4492589c8ec2e03",
+"last_poll": "2026-12-30T11:06:57Z"
 },
 "DE_LU|ws_id|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:17:00Z"
+"last_poll": "2026-12-30T11:06:57Z"
 },
 "DK1|gen_da|2026-12-26": {
 "hash": "5126c3686e65a59f",
@@ -305,11 +305,11 @@
 },
 "DK1|gen_da|2026-12-30": {
 "hash": "aa62df39860e42ad",
-"last_poll": "2026-12-30T03:18:38Z"
+"last_poll": "2026-12-30T11:08:44Z"
 },
 "DK1|gen_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:18:39Z"
+"last_poll": "2026-12-30T11:08:44Z"
 },
 "DK1|load_da|2026-12-26": {
 "hash": "98cc240d30ddebef",
@@ -328,12 +328,12 @@
 "last_poll": "2026-12-29T22:52:49Z"
 },
 "DK1|load_da|2026-12-30": {
-"hash": "7e6abd1ba183277a",
-"last_poll": "2026-12-30T03:18:32Z"
+"hash": "53d6b472021c447b",
+"last_poll": "2026-12-30T11:08:42Z"
 },
 "DK1|load_da|2026-12-31": {
-"hash": null,
-"last_poll": "2026-12-30T03:18:37Z"
+"hash": "565ad4ba451b2714",
+"last_poll": "2026-12-30T11:08:43Z"
 },
 "DK1|price_da|2026-12-26": {
 "hash": "8e6d2b40ae8e3609",
@@ -353,11 +353,11 @@
 },
 "DK1|price_da|2026-12-30": {
 "hash": "c7a8994e97275079",
-"last_poll": "2026-12-30T03:18:52Z"
+"last_poll": "2026-12-30T11:09:01Z"
 },
 "DK1|price_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:18:56Z"
+"last_poll": "2026-12-30T11:09:01Z"
 },
 "DK1|ws_cur|2026-12-26": {
 "hash": "9b8563d4b7ed4c71",
@@ -376,12 +376,12 @@
 "last_poll": "2026-12-29T22:53:02Z"
 },
 "DK1|ws_cur|2026-12-30": {
-"hash": "6dec05cbfa35a632",
-"last_poll": "2026-12-30T03:18:51Z"
+"hash": "19d86a088f735219",
+"last_poll": "2026-12-30T11:09:00Z"
 },
 "DK1|ws_cur|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:18:51Z"
+"last_poll": "2026-12-30T11:09:00Z"
 },
 "DK1|ws_da|2026-12-26": {
 "hash": "1be329bfc980d50d",
@@ -401,11 +401,11 @@
 },
 "DK1|ws_da|2026-12-30": {
 "hash": "aa85dd3d32ce87a6",
-"last_poll": "2026-12-30T03:18:41Z"
+"last_poll": "2026-12-30T11:08:46Z"
 },
 "DK1|ws_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:18:41Z"
+"last_poll": "2026-12-30T11:08:57Z"
 },
 "DK1|ws_id|2026-12-26": {
 "hash": "c5c676eeb21abfe3",
@@ -424,12 +424,12 @@
 "last_poll": "2026-12-29T22:52:55Z"
 },
 "DK1|ws_id|2026-12-30": {
-"hash": "1cee3254fde46740",
-"last_poll": "2026-12-30T03:18:41Z"
+"hash": "05c64bdd5ab52b96",
+"last_poll": "2026-12-30T11:08:58Z"
 },
 "DK1|ws_id|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:18:43Z"
+"last_poll": "2026-12-30T11:08:59Z"
 },
 "ES|gen_da|2026-12-26": {
 "hash": "49a7bb2f07110ab0",
@@ -449,11 +449,11 @@
 },
 "ES|gen_da|2026-12-30": {
 "hash": "11e68a9860b86986",
-"last_poll": "2026-12-30T03:19:01Z"
+"last_poll": "2026-12-30T11:09:16Z"
 },
 "ES|gen_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:19:01Z"
+"last_poll": "2026-12-30T11:09:17Z"
 },
 "ES|load_da|2026-12-26": {
 "hash": "e429639689346926",
@@ -473,11 +473,11 @@
 },
 "ES|load_da|2026-12-30": {
 "hash": "d5c94f3812d84e56",
-"last_poll": "2026-12-30T03:18:58Z"
+"last_poll": "2026-12-30T11:09:03Z"
 },
 "ES|load_da|2026-12-31": {
-"hash": "6c9a2af34ce7c8b0",
-"last_poll": "2026-12-30T03:19:01Z"
+"hash": "baadac1871e5932b",
+"last_poll": "2026-12-30T11:09:13Z"
 },
 "ES|price_da|2026-12-26": {
 "hash": "7cda444d2451246d",
@@ -496,12 +496,12 @@
 "last_poll": "2026-12-29T22:53:20Z"
 },
 "ES|price_da|2026-12-30": {
-"hash": "610309472204fd52",
-"last_poll": "2026-12-30T03:19:19Z"
+"hash": "efa931b7365ae1df",
+"last_poll": "2026-12-30T11:09:33Z"
 },
 "ES|price_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:19:20Z"
+"last_poll": "2026-12-30T11:09:34Z"
 },
 "ES|ws_cur|2026-12-26": {
 "hash": "c5af62e0d1308d7f",
@@ -520,12 +520,12 @@
 "last_poll": "2026-12-29T22:53:18Z"
 },
 "ES|ws_cur|2026-12-30": {
-"hash": "87901b0a1d842e48",
-"last_poll": "2026-12-30T03:19:13Z"
+"hash": "9eaf81e41328e529",
+"last_poll": "2026-12-30T11:09:24Z"
 },
 "ES|ws_cur|2026-12-31": {
-"hash": "1ccbdbe01eeab323",
-"last_poll": "2026-12-30T03:19:15Z"
+"hash": "bbca195aaf9b115b",
+"last_poll": "2026-12-30T11:09:31Z"
 },
 "ES|ws_da|2026-12-26": {
 "hash": "7af62493a8589227",
@@ -545,11 +545,11 @@
 },
 "ES|ws_da|2026-12-30": {
 "hash": "ee917b12d34fa0c9",
-"last_poll": "2026-12-30T03:19:03Z"
+"last_poll": "2026-12-30T11:09:17Z"
 },
 "ES|ws_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:19:04Z"
+"last_poll": "2026-12-30T11:09:18Z"
 },
 "ES|ws_id|2026-12-26": {
 "hash": "c52da560516206ec",
@@ -568,12 +568,12 @@
 "last_poll": "2026-12-29T22:53:17Z"
 },
 "ES|ws_id|2026-12-30": {
-"hash": null,
-"last_poll": "2026-12-30T03:19:08Z"
+"hash": "8f79d79f5aaa6807",
+"last_poll": "2026-12-30T11:09:18Z"
 },
 "ES|ws_id|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:19:11Z"
+"last_poll": "2026-12-30T11:09:19Z"
 },
 "FR|gen_da|2026-12-26": {
 "hash": "7020c397a47b578b",
@@ -593,7 +593,7 @@
 },
 "FR|gen_da|2026-12-30": {
 "hash": "9a9ad3d65948ddd0",
-"last_poll": "2026-12-30T03:17:17Z"
+"last_poll": "2026-12-30T11:07:20Z"
 },
 "FR|gen_da|2026-12-31": {
 "hash": null,
@@ -617,11 +617,11 @@
 },
 "FR|load_da|2026-12-30": {
 "hash": "e554ef4516e994a0",
-"last_poll": "2026-12-30T03:17:17Z"
+"last_poll": "2026-12-30T11:07:19Z"
 },
 "FR|load_da|2026-12-31": {
-"hash": null,
-"last_poll": "2026-12-30T03:17:17Z"
+"hash": "54a9b136fc4d6382",
+"last_poll": "2026-12-30T11:07:19Z"
 },
 "FR|price_da|2026-12-26": {
 "hash": "903a9cb5286dac57",
@@ -641,11 +641,11 @@
 },
 "FR|price_da|2026-12-30": {
 "hash": "ea91c4bf3963248c",
-"last_poll": "2026-12-30T03:17:34Z"
+"last_poll": "2026-12-30T11:07:39Z"
 },
 "FR|price_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:17:35Z"
+"last_poll": "2026-12-30T11:07:40Z"
 },
 "FR|ws_cur|2026-12-26": {
 "hash": "715dcf051be9ae48",
@@ -664,8 +664,8 @@
 "last_poll": "2026-12-29T22:51:54Z"
 },
 "FR|ws_cur|2026-12-30": {
-"hash": "d58cb77ce5c8ed18",
-"last_poll": "2026-12-30T03:17:34Z"
+"hash": "5bfd0d24e31d90e2",
+"last_poll": "2026-12-30T11:07:38Z"
 },
 "FR|ws_cur|2026-12-31": {
 "hash": null,
@@ -689,11 +689,11 @@
 },
 "FR|ws_da|2026-12-30": {
 "hash": "8e901bb12960d7f0",
-"last_poll": "2026-12-30T03:17:31Z"
+"last_poll": "2026-12-30T11:07:21Z"
 },
 "FR|ws_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:17:32Z"
+"last_poll": "2026-12-30T11:07:26Z"
 },
 "FR|ws_id|2026-12-26": {
 "hash": "04573048e2ef6979",
@@ -712,12 +712,12 @@
 "last_poll": "2026-12-29T22:51:53Z"
 },
 "FR|ws_id|2026-12-30": {
-"hash": "d58cb77ce5c8ed18",
-"last_poll": "2026-12-30T03:17:32Z"
+"hash": "3cf564b16d35adf0",
+"last_poll": "2026-12-30T11:07:35Z"
 },
 "FR|ws_id|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:17:33Z"
+"last_poll": "2026-12-30T11:07:37Z"
 },
 "NL|gen_da|2026-12-26": {
 "hash": "a2f72430b6ac6e6b",
@@ -737,11 +737,11 @@
 },
 "NL|gen_da|2026-12-30": {
 "hash": "7c272cd5e46fc550",
-"last_poll": "2026-12-30T03:17:49Z"
+"last_poll": "2026-12-30T11:07:45Z"
 },
 "NL|gen_da|2026-12-31": {
-"hash": null,
-"last_poll": "2026-12-30T03:17:50Z"
+"hash": "4ad52d1c17efe888",
+"last_poll": "2026-12-30T11:07:53Z"
 },
 "NL|load_da|2026-12-26": {
 "hash": "40041c053cd19946",
@@ -761,11 +761,11 @@
 },
 "NL|load_da|2026-12-30": {
 "hash": "cbcd13e1d21a806b",
-"last_poll": "2026-12-30T03:17:46Z"
+"last_poll": "2026-12-30T11:07:43Z"
 },
 "NL|load_da|2026-12-31": {
-"hash": null,
-"last_poll": "2026-12-30T03:17:49Z"
+"hash": "e64dd0492f71955e",
+"last_poll": "2026-12-30T11:07:44Z"
 },
 "NL|price_da|2026-12-26": {
 "hash": "a3831ec8e17a641f",
@@ -785,11 +785,11 @@
 },
 "NL|price_da|2026-12-30": {
 "hash": "b5ea35f95b0ce26b",
-"last_poll": "2026-12-30T03:18:03Z"
+"last_poll": "2026-12-30T11:08:03Z"
 },
 "NL|price_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:18:04Z"
+"last_poll": "2026-12-30T11:08:11Z"
 },
 "NL|ws_cur|2026-12-26": {
 "hash": null,
@@ -809,11 +809,11 @@
 },
 "NL|ws_cur|2026-12-30": {
 "hash": null,
-"last_poll": "2026-12-30T03:18:00Z"
+"last_poll": "2026-12-30T11:08:02Z"
 },
 "NL|ws_cur|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:18:03Z"
+"last_poll": "2026-12-30T11:08:02Z"
 },
 "NL|ws_da|2026-12-26": {
 "hash": "3e0d9fb8cfab60c6",
@@ -833,11 +833,11 @@
 },
 "NL|ws_da|2026-12-30": {
 "hash": "e19419f5455599c0",
-"last_poll": "2026-12-30T03:17:50Z"
+"last_poll": "2026-12-30T11:07:57Z"
 },
 "NL|ws_da|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:17:51Z"
+"last_poll": "2026-12-30T11:07:58Z"
 },
 "NL|ws_id|2026-12-26": {
 "hash": "3e0d9fb8cfab60c6",
@@ -856,11 +856,11 @@
 "last_poll": "2026-12-29T22:52:10Z"
 },
 "NL|ws_id|2026-12-30": {
-"hash": null,
-"last_poll": "2026-12-30T03:17:51Z"
+"hash": "e19419f5455599c0",
+"last_poll": "2026-12-30T11:08:00Z"
 },
 "NL|ws_id|2026-12-31": {
 "hash": null,
-"last_poll": "2026-12-30T03:17:52Z"
+"last_poll": "2026-12-30T11:08:01Z"
 }
 }
